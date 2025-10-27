@@ -1,0 +1,297 @@
+
+/*
+@font-face{
+    src: url(/fonts/fakefontname.ttf);
+    font family: fakefontname;
+}
+    this is how to import a custom font
+*/     
+
+        body{
+            background-color: black;
+
+           /* background-image: url() this is the way to set a background for the entire page */
+        }
+
+        h1{
+            color: white;
+
+            font-family: verdana, arial;       /* this font will be applied to all h1 elements */
+            font-size: 1.2em;
+        }
+
+        /* p{
+            
+        } */
+        #p4{                                    /* this is the way to select an id */
+            color: blue;
+            background-color: lightgray;
+        }
+        .first{                                 /* this is the way to select a class */
+            color: green;
+        }
+        .second{
+            color: yellow;
+        }
+
+
+/* °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#°
+        FONTS
+*/ 
+
+        .fontina{
+            color: red;
+
+            font-family: "lucida console", "courier new";           /* this is how you set a font into an element: you should use multiple fonts, if the first one is not available, it will use the second one */
+            font-size: 20px;
+            font-weight: bold;
+            font-style: italic;
+        }
+
+
+/* °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#°
+        BORDERS
+*/ 
+
+        .title{
+            border-style: solid;                /* border-style can be solid (____), dashed (---), dotted (...), double(===), groove , ridge, inset (inverted L), outset (flipped L), none (removed) */
+            border-width: 3px;
+            border-color: rgb(169, 42, 198);
+            border-radius: 15px;                /* rounded borders */
+
+            /* you can use shorthand form too */
+            /* border: 3px solid rgb(169, 42, 198);  it the same as the first 3 commands*/
+        }
+        #borader1{
+            border-bottom: 2px solid red;    /* you can set border for each side */
+            border-top: 2px solid yellow;
+            border-left:5px dotted green;
+            border-radius:10px;
+        }
+
+
+/* °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#°
+        SHADOWS
+*/ 
+
+        #shadowy{
+            text-shadow: 3px 2px 4px rgb(18, 149, 182), 3px -2px 4px rgb(33, 49, 231);      /* x offset y offset blur color, you can add after a comma another shadow*/
+        }
+        #box1{
+            width: 100px;
+            height: 100px;
+            background-color: rgb(26, 24, 24);
+            box-shadow: 3px 2px 4px rgb(18, 149, 182);      /* x offset y offset blur color, you can add after a comma another shadow, this time for a box and not for text*/
+        }
+
+
+/* °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#°
+        MARGINS
+*/ 
+
+        #marge{
+            margin: -8px;               /* margin is the space outside the element, you can force it to move with negative and positive numbers (the slider will appear if you move to much to the left), you can set it for each side too (margin-top, margin-bottom, margin-left, margin-right) */
+        }
+        .box{
+            border: 5px solid;
+            font-size:4.5em;
+            width: 250px;
+            height: 250px;
+            margin-left: auto;          /* auto will set automatically the margin scaling it to the dimension of the page, it will not override a specific margin value if stated (for example the green box has a value) */
+        }
+        #box2{
+            background-color:blue;
+            margin-top: 50px;
+        }
+        #box3{
+            background-color:green;
+            margin: 20px;               /* margin is the space outside the element, in any direction if not specified, consider it like a force field emanating from the object */
+        }
+
+
+/* °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#°
+        FLOAT PROPERTY
+*/ 
+
+        #img1{
+            float: left;
+            margin-right: 10px;
+        }
+        #img2{
+            float: right;
+            margin-left: 10px;
+        }
+        #boximgB{
+            border: 3px solid;
+            display: flow-root;
+        }
+
+
+/* °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#°
+        OVERFLOW PROPERTY
+*/ 
+
+        #overtherainbow{
+            border: 2px solid rgb(0, 8, 230);
+            height: 50px;                     /* height this time is set to let the text overflow on purpose, but it can happen in reality in many cases */ 
+            overflow: auto;                   /* overflow can be visible (default, the text will overflow the box), hidden (the text will be cut to fit the box, but you can still interact with it, only is hidden), scroll (the text will be cut but a scroll bar will appear to see the rest of the text. the scroll bar will be always on even when the text is completely into the boundaries), auto (the text will be cut but a scroll bar will appear only if needed {best}) */ 
+            /* overflow-clip-margin: 13px;        this will add a margin to the clip overflow, so the text will be cut 13px after the box limit */
+        }
+
+
+/* °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#°
+        DISPLAY PROPERTY + hidden
+*/ 
+
+        #block1{
+            background-color: tomato;
+            width: 100px;
+            height: 100px;
+            display: block;
+        }
+        #line1{
+            background-color: rgb(31, 207, 220);
+            width: 100px;
+            height: 100px;                                /* span is inline by default, so height and width will be ignored. if you change the display then they will listned to */
+            display: block;
+        }
+
+        #block2{
+            background-color: tomato;
+            width: 100px;
+            height: 100px;
+            display: inline;
+        }
+        #line2{
+            background-color: rgb(31, 207, 220);
+            width: 100px;
+            height: 100px;                                /* when something is inline, the other element will stack near it if possible, because the horizontal space is not "occupied" by any block */
+            display: inline;
+        }
+
+        #block3{
+            background-color: tomato;
+            width: 100px;
+            height: 100px;
+            display: inline-block;
+        }
+        #line3{
+            background-color: rgb(31, 207, 220);
+            width: 100px;
+            height: 100px;                                /* when something is inline-block, the other element will stack inline near it if possible (only on a single line, but it's solvable with the float property), but the hight and width will be applied */
+            display: inline-block;
+        }
+
+        #block4{
+            background-color: tomato;
+            width: 100px;
+            height: 100px;
+            display: none;                                /* with none nothing is displayed */
+        }
+        #line4{
+            background-color: rgb(31, 207, 220);
+            width: 100px;
+            height: 100px;     
+            display: inline-block;                           /* also with VISIBILITY: hidden; again nothing is displayed but the element still takes space*/
+            visibility: hidden;
+        }
+
+
+/* °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#°
+        width and height
+*/ 
+
+        .boxy{
+            border: 2px solid;
+            box-sizing: border-box;       /* this will make the width and height to include also the border and padding, so the element will not grow in size if you add padding or border (it will stay exactly as the width and height stated) */
+            
+            text-align: center;
+
+            height: auto;                  /* height and width can be auto (default, the height will be as high as the content inside it), a specific value (the height will be fixed to that value, if the content is more it will overflow) or 100% (the height will be as high as the parent element [that maybe is the entire page], if the parent has auto it will not work) */
+            width: 50%;
+            float: left;                   /* float will only work if there is the space to float, so if ther's not enough space it will stay down, untill the window is expanded */
+            padding: 25px;
+        }
+        .boxylimited{
+            border: 2px solid;
+            box-sizing: border-box;       
+
+            text-align: center;
+
+            height: auto;                  
+            width: 50%;                   
+            padding: 25px;
+
+            min-width: 75%;                /* MIN is complicated because it will force the object to occupy that space, but if the parent is smaller it will overflow, maybe even over the elements above it */
+            max-height: 35%;
+        }
+
+
+/* °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#°
+        position
+*/ 
+
+        /* static is the standard position of an element */
+
+        #boxpos1{
+            width: 200px;
+            height: 200px;
+            background-color: orange;
+
+            position: relative;           /* relative will move the element from its original position, so when you add pixels in some direction (for example the top as seen) it will consider it relative from it's original position */
+            top: 100px;
+            left: 100px;
+        }
+        #boxpos2{
+            width: 20px;
+            height: 2px;
+            background-color: rgb(19, 237, 37);
+
+            position: fixed;           /* fixed will stamp the element to the frame of view, so when you move the page it will always be on top of the text, and it will move with it (ADS) */
+            right:10px;
+            bottom:10px;
+        }
+
+        #boxpos3{
+            width: 200px;
+            height: 200px;
+            background-color: rgb(193, 23, 23);
+
+            position: relative;           /* this is the box that's acting as an ancestor to the nested box, relative is the standard way to move a box*/
+            top: 100px;
+            left: 100px;
+        }
+
+        #boxpos31{
+            width: 100px;
+            height: 100px;
+            background-color: rgb(203, 18, 220);
+
+            position: absolute;           /* since box 31 is contained in box 3, box 3 is it's nearest ancestor, if i move box 3 the box 31 will sill be in it's relative position  */
+            top: 50px;
+            left: 50px;
+
+        }
+        #boxpos4{
+            width: 100px;
+            height: 50px;
+            background-color: rgb(19, 232, 150);
+
+            position: sticky;             /* sticky will make the element stick relative to the scroll position, so when you scroll down it will be catched an it will stay stuck to the top of the page (or where it specified to make it stick) until the parent element is completely out of view */
+            top: 0px;
+        }
+
+
+/* °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#°
+        background image
+*/ 
+
+        #backimage{
+            background-image: url(images/fern.jpg);
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed;       /* this will make the background image fixed, so when you scroll down the image will stay in the same position */
+
+            background-size: cover;
+            
+        }

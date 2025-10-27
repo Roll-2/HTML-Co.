@@ -1,0 +1,419 @@
+<!--normally you name the basic file for your website "index.html" so that web servers can find it easily. This is a simple HTML document structure.--> 
+
+<!--comments in HTML are written between "<!- -and- ->" -->
+
+<!DOCTYPE html>                                                                 <!--this is a declaration that defines this document to be HTML5-->
+
+<html>                                                                          <!--the root element of an HTML page, it has a beginning and an end tag, all other elements are inside it, they are the core space of the document-->
+
+    <head>                                                                      <!--the head element contains meta INFORMATION about the document, like its title and links to stylesheets (only 1 per doc.)-->
+        <meta charset="UTF-8">                                                  <!--this element specifies the character encoding for the HTML document, UTF-8 is the most common character encoding-->
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">  <!--this element provides instructions to the browser on how to control the page's dimensions and scaling, it is essential for responsive web design on different devices-->
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">                   <!--this element is used to specify the document mode for Internet Explorer, it tells IE to use the latest rendering engine available-->
+
+        <link rel="icon" href="images/favicon.jpg" type="image/jpg">            <!--PAGE IMAGE: this element links to an icon file that will be used as the favicon for the webpage, it appears in the browser tab and bookmarks-->
+
+        <title>Quazar basic HTML</title>                                        <!--the title element defines the title of the document, it is shown in the browser's title bar or tab-->
+    </head>
+
+
+    <body>                                                                      <!--the BODY element contains alle of the visible page content (only 1 per doc.)-->
+        <h1>--WELCOME--</h1>
+
+        <a id="top"></a>                                                        <!--this is an anchor, it is used to create a link to a specific section of the page (USED IN THE HYPERLINK SECTION)-->
+
+        <h1>Hello, World!</h1>                                                  <!--the h1 element defines a large heading-->
+
+        <h2>This is a subheading</h2>                                           <!--the h2 element defines a subheading, smaller than h1-->
+
+        <h3>This is a smaller subheading</h3>                                   <!--the h3 element defines a smaller subheading, smaller than h2-->
+
+        <h4>This is an even smaller subheading</h4>                             <!--the h4 element defines an even smaller subheading, smaller than h3-->
+
+        <h5>This is a tiny subheading</h5>                                      <!--the h5 element defines a tiny subheading, smaller than h4-->
+
+        <h6>This is the smallest subheading</h6>                                <!--the h6 element defines the smallest subheading, smaller than h5-->
+
+
+        <br>                                  <!--the br element defines a line break, it is an empty element and does not have a closing tag-->
+        <hr>                                  <!--the hr element defines an horizontal line as a brake (horizontal rule), it is also an empty element-->
+
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum minus eos officiis fuga consequatur sit quod libero. Temporibus veritatis a aut facere officiis non tempore voluptate! At aspernatur numquam pariatur.
+        </p>                                  <!--the p element defines a paragraph, this is also using a lorem command to generate text -->
+
+        <pre>
+            This is preformatted text.
+
+            It preserves both spaces and line breaks.
+
+            Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            Totam ipsum repellendus libero obcaecati voluptatem fuga neque, deserunt aperiam aliquid rem adipisci quam necessitatibus odit tempore ut sint architecto consectetur facere!
+        </pre>                                <!--the pre element defines preformatted text, it preserves both spaces and line breaks: it displays empthy lines and "en-coloumns" the paragraph-->
+        
+<!-- °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° -->
+        <br>
+        <hr>
+        <h1>--TEXT FORMATTING--</h1>
+
+        <p>this is normal text</p>
+        <p>this is <b>bold</b> text</p>
+        <p>this is <i>italic</i> text</p>
+        <p>this is <u>underlined</u> text</p>
+        <p>this is <del>deleted</del> text</p>
+        <p>this is <big>big</big> text</p>
+        <p>this is <small>small</small> text</p>
+        <p>this is <sub>subscript</sub> text</p>
+        <p>this is <sup>superscript</sup> text</p>
+        <p>this is <tt>monospaced</tt> text</p>
+        <p>this is <mark style="background-color: aquamarine;">marked</mark> text</p>   <!--the mark element defines marked or highlighted text, the style (CSS) attribute is used to add a background color to the marked text-->
+
+
+<!-- °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° -->
+        <br>
+        <hr>
+        <h1>--HYPERLINKS--</h1>
+
+        <a href="https://www.wikipedia.org/" target="_blank" title="Goes to wikipedia">    <!--the anchor "a" element defines a hyperlink-->  
+            Click me
+        </a>                   
+                        <!--There are ATTRIBUTES, they are the things after the element name and inside of the <>, they add stuff to the elements:-->     
+                        <!--href specifies the URL of the page or the file the link goes to-->  
+                        <!--target states if the link opens in a new tab ora in the current window (_blank for new )-->
+                        <!--title specifies extra info about the link, shown as a tooltip when hovering over the link-->
+
+        <br>
+
+        <a href="Lyrics.html" title="Goes to the Lyrics page">   <!--this is a link to another HTML file in the same directory, called RELATIVE url, the one before was an ABSOLUTE url-->
+            Imagine Lyrics
+        </a>                                  
+
+        <br>
+
+        <a href="#top" title="Goes to the top of the page">  <!--this is a link to a specific section of the page, it uses an anchor # with an id attribute (at the top od the document there is the id identifier with <a id=""></a>)-->
+            Beginning
+        </a>
+
+        <br>
+
+        <a href="mailto:rollo@fintomail.com" title="Send you an email">  <!--this is a link that opens the default email client to send an email-->
+            Email me
+        </a>
+
+        <br>
+
+        <a href="https://www.wikipedia.org/" target="_blank" title="Goes to wikipedia">    <!--this is a link that uses an image instead of text-->
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Wikipedia-logo.png/800px-Wikipedia-logo.png" alt="Wikipedia Logo" width="100">   <!--this is an image from the web using a web source turned to an hyperlink-->
+        </a>
+
+
+<!-- °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° -->
+        <br>
+        <hr>
+        <h1>--IMAGES--</h1>
+
+        <img src="images/landing 3.jpg" alt="duna landing" height="280">  <!--the img element defines an image, it is an empty element and does not have a closing tag, this is an image in the same directory as the html file-->
+        <!--src (source) specifies the path to the image, it can be a relative or absolute URL-->
+        <!--alt provides an alternative text for the image, if the image cannot be displayed for some reason (helpfull for a screen reader)-->
+        <!--width and height specify the width and height of the image in pixels, if you state only one, the other one will scale automatically. it seems that the "width" command rules above the hight one-->
+        <br>
+        <img src="images/landing 3.jpg" alt="duna landing squared" hight="500" width="500">  <!--this is the same image but with different dimensions-->
+        <br>
+        <img src="images/science baloon.png" alt="science baloon squared" hight="500" width="600"> 
+        <br>
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Wikipedia-logo.png/800px-Wikipedia-logo.png" alt="Wikipedia Logo" width="200">  <!--this is an image from the web using a web source-->
+
+        <br>
+        <img src="gifs/I_DON'T_HAVE_A_GIF.gif" alt="This is an animated gif" width="200">  <!--this si ohw to add gif files.... this is an image that does not exist, so the alt text will be shown instead-->
+
+
+<!-- °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° -->
+        <br>
+        <hr>
+        <h1>--AUDIO--</h1>
+
+        <h2>rain sounds</h2>
+        <audio controls autoplay muted loop>                                    <!--the audio element is used to embed sound content in a document, it has a beginning and an end tag-->
+            <source src="music/rain-03.mp3" type="audio/mpeg">                  <!--the source element is used to specify multiple media resources for media elements like audio and video-->
+            <source src="music/rain-03.ogg" type="audio/ogg">                   <!--it is useful to provide multiple formats of the same audio file, so that the browser can choose the one it supports-->
+            <source src="music/rain-03.wav" type="audio/wav">                   <!--it is useful to provide multiple formats of the same audio file, so that the browser can choose the one it supports-->
+            Your browser does not support the audio element.                    <!--this text will be shown if the browser does not support the audio element-->
+        </audio>
+        <!--the "controls" attribute adds audio controls, like play, pause, and volume-->
+        <!--the "autoplay" attribute makes the audio start playing as soon as it is ready-->
+        <!--the "muted" attribute mutes the audio by default, usefull for autoplay-->
+        <!--the "loop" attribute makes the audio start over again, every time it is finished-->
+
+
+<!-- °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° -->
+        <br>
+        <hr>
+        <h1>--VIDEOS--</h1>
+
+        <video width="420" height="240" controls autoplay muted loop>           <!--the video element is used to embed video content in a document, it has a beginning and an end tag-->
+            <source src="video/video.mp4" type="video/mp4">                     <!--the source element is used to specify multiple media resources for media elements like audio and video-->
+            <source src="videos/video.webm" type="video/webm">                  <!--it is useful to provide multiple formats of the same video file, so that the browser can choose the one it supports-->
+            Your browser does not support the video tag.                        <!--this text will be shown if the browser does not support the video element-->
+        </video>
+        <!--the "controls" attribute adds video controls, like play, pause, and volume-->
+        <!--the "autoplay" attribute makes the audio start playing as soon as it is ready-->
+        <!--the "muted" attribute mutes the audio by default, usefull for autoplay-->
+        <!--the "loop" attribute makes the audio start over again, every time it is finished-->
+
+        <br>
+
+        <p>
+            video as an hyperlink:
+        </p>
+            <a href="https://en.wikipedia.org/wiki/Rain" title="brings you under the rain">     <!--this is a link that uses a video instead of text (ads)-->
+                <video width="420" height="240" controls autoplay muted loop>           
+                    <source src="video/video.mp4" type="video/mp4">                     
+                    <source src="videos/video.webm" type="video/webm">                    
+                    Your browser does not support the video tag.                        
+                </video>
+            </a>
+
+
+<!-- °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° -->
+        <br>
+        <hr>
+        <h1>--SPAN & DIV--</h1>
+        <!-- SPAN & DIV (groups for style) -->
+
+            <h1><span style="background-color: tomato;">is a span title</span></h1>     <!--the span element is an INLINE container used to mark up a part of a text, or a part of a document, it does not inherently represent anything, you have to use CSS-->
+            <h1><div style="background-color: blueviolet;">is a div title</div></h1>    <!--the div element is a BLOCK container (entire width of the document) used to group together HTML elements and apply CSS styles to many elements at once, it does not inherently represent anything-->
+
+            <p><span style="background-color: tomato;">this is a span sentence</span></p>     
+            <p><div style="background-color: blueviolet;">this is a div sentence</div></p>
+
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. <span style="background-color: tomato;"> Architecto quos aspernatur ipsa, sint molestias repellat consequatur perspiciatis sequi est magni rerum aut adipisci deserunt eaque provident nisi tempore animi delectus.</span></p>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. <div style="background-color: blueviolet;"> Architecto quos aspernatur ipsa, sint molestias repellat consequatur perspiciatis sequi est magni rerum aut adipisci deserunt eaque provident nisi tempore animi delectus.</div></p>
+
+
+<!-- °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° -->
+        <br>
+        <hr>
+        <h1>--LISTS--</h1>
+
+        <h4>My favorite drinks:</h4>
+        <ul>                                                                                                <!--the ul element defines an "unordered (bulleted) list"-->
+            <li>Coffee</li>                                                                                 <!--the li element defines a "list item", it must be inside a ul or ol element-->
+            <li>Tea</li>
+            <li>Milk</li>
+            <li>Juices:</li>
+                <ul>                                                                                        <!--nested list-->
+                    <li>Orange Juice</li>
+                    <li>Apple Juice</li>
+                    <li>Grape Juice</li>
+                </ul>
+        </ul>
+        <br>
+
+        <h4>My daily routine:</h4>
+        <ol>                                                                                                 <!--the ol element defines an "ordered (numbered) list"-->
+            <li>Wake up</li>
+            <li>Brush teeth</li>
+            <li>Have breakfast</li>
+            <li>Go to uni</li>
+        </ol>
+        <br>
+
+        <h4>Drink descriptions:</h4>
+        <dl>                                                                                                 <!--the dl element defines a "description list"-->
+            <dt>Coffee</dt>                                                                                  <!--the dt element defines a "term/name" in a description list-->
+            <dd>A hot drink made from the roasted and ground seeds (coffee beans) of a tropical shrub.</dd>  <!--the dd element describes the term/name in a description list-->
+
+            <dt>Tea</dt>
+            <dd>A hot drink made by infusing the dried, crushed leaves of the tea plant in boiling water.</dd>
+
+            <dt>Milk</dt>
+            <dd>A white liquid produced by the mammary glands of mammals.</dd>
+
+
+<!-- °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° -->
+        <br>
+        <hr>
+        <h1>--TABLES--</h1>
+
+        <h4>Store Hours:</h4>
+            <table>
+                <tr>                             <!--the tr element defines a row in a table (TABLE ROW)-->
+                    <th>Day</th>                 <!--the th element defines a header cell in a table, it is bold and centered by default-->
+                    <th>Open</th>
+                    <th>Close</th>
+                </tr>
+                <tr>
+                    <td>Monday</td>              <!--the td element defines a standard cell in a table-->
+                    <td>8:00 AM</td>
+                    <td>6:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Tuesday</td>
+                    <td>8:00 AM</td>
+                    <td>6:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Wednesday</td>
+                    <td>8:00 AM</td>
+                    <td>6:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Thursday</td>
+                    <td>8:00 AM</td>
+                    <td>6:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Friday</td>
+                    <td>8:00 AM</td>
+                    <td>6:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Saturday</td>
+                    <td>9:00 AM</td>
+                    <td>5:00 PM</td>
+                </tr>
+                <tr>
+                    <td>Sunday</td>
+                    <td colspan="2">Closed</td>  <!--the colspan attribute defines the number of columns a cell should span across-->
+                </tr>
+            </table>
+
+        <br>
+
+            <h4>Store Hours 2:</h4>
+            <table border="1">                  <!--the border attribute adds a border to the table, it is an old way to do it, now it is better to use CSS-->
+                <tr align="center" style="background-color: lightgrey;">               <!--the style attribute is used to add CSS styles to an element-->   
+                    <th width="100">Sunday</th>                 
+                    <th width="100">Monday</th>
+                    <th width="100">Tuesday</th>
+                    <th width="100">Wednesday</th>                 
+                    <th width="100">Thursday</th>
+                    <th width="100">Friday</th>
+                    <th width="100">saturday</th>                 
+                </tr>
+                <tr align="center" style="background-color: blue;">               <!--the align attribute specifies the alignment of the content in a cell (deprecated in HTML5, use CSS instead)-->
+                    <td>Closed</td>              
+                    <td>9-5</td>
+                    <td>9-5</td>
+                    <td>9-5</td>
+                    <td>9-5</td>
+                    <td>9-5</td>
+                    <td>9-5</td>    
+                </tr>
+            </table>
+
+
+<!-- °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° -->
+        <br>
+        <hr>
+        <h1>--BUTTONS--</h1>
+
+        <button style="font-size: 25px; background-color: lightgoldenrodyellow; border-radius: 20px;" onclick="alert('You clicked me!')">Click Me!</button>   <!--the button element defines a clickable button--> <!--CSS properties are separated by ;-->
+<br>
+<br>
+        <a href="https://it.wikipedia.org/wiki/Button_(informatica)" title="Goes to the wikipedia page about buttons">  <!--this is a link that uses a button instead of text-->
+            <button style="font-size: 25px; background-color: lightskyblue; border-radius: 20px;">Click Me!</button>
+        </a>
+<br>
+<br>
+        <a href="Lyrics.html" title="Goes to the Lyrics page">  <!--this is a link that goes to a second html page a button instead of text-->
+            <button style="font-size: 25px; background-color: lightsalmon; border-radius: 20px;">Click Me!</button>
+        </a>
+
+
+<!-- °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° -->
+        <br>
+        <hr>
+        <h1>--FORM--</h1>
+
+        <form action="index.php" method="POST" enctype="multipart/form-data">                    <!--the form element is used to create an HTML form for user input, it has a beginning and an end tag, it uses 2 methods: POST for passwords and secure data, GET that appends the included information in the url and it's not SAFE for important data-->
+
+            <label for="username">Username:</label>                <!--the label element defines a label for an input element, the for attribute should be the same as the id of the input element it is associated with-->
+            <input type="text" id="username" required>             <!--the input element is used to create interactive controls in a web form that users can use to enter data, it's connected to the label by an ID, it can be REQUIRED before submitting-->
+    <br><br>
+
+            <label for="password">Password:</label>                <!--this time we set a min and max size for the answer, as well as a "placeholder" for the password element-->
+            <input type="password" id="password" placeholder="Password" minlenght="4" maxlenght="15" required> 
+    <br><br>
+
+            <label for="E-mail">E-mail:</label>                    <!--this time is the same but for the email element-->
+            <input type="email" id="E-mail" placeholder="Ssquarepants@fakemail.com" maxlenght="30" required> 
+    <br><br>
+
+            <label for="phone">Phone #:</label>                    <!--this time is the same but for the phone number element, for this is useful the PATTERN element instead than the min|max to correctly state the number [0-9] in segments of {lenght}- -->
+            <input type="tel" id="phone" placeholder="+39-561-738-9653" pattern="[0-9]{3}-[0-9{3}-[0-9]{4}]" required> 
+    <br><br>
+
+            <label for="bday">Birthdate:</label>                    <!--the DATE element implements on itself the calendar usually found in websites -->
+            <input type="date" id="bday" required> 
+    <br><br>
+            
+            <label for="quantity">Quantity:</label>                    <!--the quantity element implements a number with arrows, standard you can go to negative numbers so it's usually helpfull to set a min and max. the VALUE attribute sets the default value to the number imposed -->
+            <input type="number" id="quantity" min="0" max="99" value="1" required> 
+    <br><br>
+
+            <label for="title">Title:</label>                    <!-- the "radio" button works for a selection from different choices (labels), the "NAME" atribute regroups all the radios buttons into one, so there is only 1 choice possible -->
+
+            <label for="Mr">Mr.</label> 
+            <input type="radio" id="Mr" value="Mr" name="title">
+            <label for="Ms">Ms.</label> 
+            <input type="radio" id="Ms" value="Ms" name="title">
+            <label for="PhD">PhD.</label> 
+            <input type="radio" id="PhD" value="PhD" name="title">
+    <br><br>
+
+            <label for="pay">Payment:</label>           <!-- this is a drop down menu, it uses the SELECT element instead than the INPUT -->
+            <select id="pay">
+                <option value="visa">visa</option>
+                <option value="mastercard">mastercard</option>
+                <option value="giftcard">giftcard</option>
+            </select>
+    <br><br>
+
+            <label for="subscribe">Subscribe:</label>           <!-- this is a checkbox, it's used as an "accept terms of service" for example -->
+            <input type="checkbox" id="subscribe" checked>      <!--the checkbox element allows the user to select one or more options from a set, the CHECKED attribute sets it as selected by default-->
+    <br><br>
+
+            <label for="comment">Comment:</label>               <!-- this is a textarea, it's used to let the person write a comment, you can decide the size with the rows and columns attributes -->
+            <textarea id="comment" rows="3" cols="25"></textarea>           
+    <br><br>
+
+            <label for="file">File:</label>
+            <input type="file" is="file" accept="image/png, image/jpeg">                   <!--the input element is an empty element and does not have a closing tag, the accept attribute adds a file type upload control, by default every type is accepted-->
+            <!-- !!N.B.!! When sending large quantity of data, for example an image, it's best to change the ENCRYRPTION TYPE of the form, in the beginning when completing the "form" element (<form action="" method="" enctype="multipart/form-data") -->
+    <br><br>
+
+            <input type="reset" value="reset">                     <!--the input element is an empty element and does not have a closing tag, the RESET variant adds a reset button that clears all the fields in the form-->
+            <input type="submit" value="Submit">                   <!--the input element is an empty element and does not have a closing tag, the SUBMIT variant adds a submit button-->
+        </form>
+
+
+<!-- °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° -->
+        <br>
+        <hr>
+        <h1>--HEADER & FOOTER--</h1>
+        <!-- they are semantic tags, they describe the meaning to the website and the developer, they help organize and CSS is applied usefull. They are used for the introductory content or concluding content, respectedly-->
+
+        <header style="background-color: mediumpurple;">      <!-- CSS is applied to all the container-->
+            <h1>Welcome to my help page for HTML</h1>
+            <a href="">Home</a> <a href="">About us</a> <a href="">Products</a> <a href="">Customer service</a>    <!-- a symple (fake links) navigation bar-->
+            <hr>
+        </header>
+
+            <main>
+                <h4> this is all the main text of the document.... very important stuff</h4>
+                <p> Lorem, ipsum dolor sit amet consectetur adipisicing elit. Commodi quisquam quia, blanditiis excepturi, placeat assumenda ab cum fugit culpa perferendis eveniet in vel. Aliquid, sunt ullam. Aliquid repudiandae accusantium ea!</p>
+            </main>
+
+        <footer style="background-color: mediumpurple;">
+            <hr>
+            author: Roll<br>
+            &copy; copyright reserved<br> <!-- &copy; displays the copyright simbol -->
+            <small><a href="mailto: rolloilpollo@fakemail.com">rolloilpollo@fakemail.com</a></small>
+        </footer>
+
+        <br>
+    </body>
+    
+</html>

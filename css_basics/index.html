@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+
+<html>
+    <meta charset="UTF-8">                                                  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">   
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">                   
+
+    <link rel="icon" href="images/cascata.jpg" type="image/jpg">            
+
+    <title>Cascading Syile Sheets</title>
+
+    <!-- internal css * (commented to not interfere with the external file)
+    <style>           
+        body{
+            background-color: black;
+        }
+        h1{
+            color: white
+        }
+        p{
+            color: white
+        }
+    </style>
+    -->
+
+    <!-- external css **, it's practically the internal sintax but placed into another file -->
+    <link rel="stylesheet" href="style.css">
+
+</html>
+
+<body style="background-color: black">
+    <!-- css can be applied inline, so directly into the arguments of an element, ora an entire block-->
+
+    <h1 style="color: white">This is an inline application</h1>
+
+    <p style="color: white">Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur, hic id deserunt odio asperiores aspernatur harum ab culpa minus odit minima, adipisci eius placeat temporibus possimus, beatae sint. Natus, ratione.</p>
+    <p style="color: rgb(32, 184, 211)">Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur, hic id deserunt odio asperiores aspernatur harum ab culpa minus odit minima, adipisci eius placeat temporibus possimus, beatae sint. Natus, ratione.</p>
+    <p style="color: white">Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur, hic id deserunt odio asperiores aspernatur harum ab culpa minus odit minima, adipisci eius placeat temporibus possimus, beatae sint. Natus, ratione.</p>
+
+    <!-- css can also be applied internally, so not writing directly into the element, but in the html main element you can state a style command and to where it needs to be applied * -->
+
+    <!-- the most used way is external, so you create an external file (that is also reusable and applyable to different pages of your site) and then you state in the beginning a LINK that refers to that file **. to apply an effect only on a specific element you have to state an id for the object -->
+    <!-- from now on every css change will be made on the style.css external file-->
+    <p id="p4">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Alias doloremque ea amet expedita porro, maiores iusto, error pariatur odio ipsam minus quam maxime labore officiis saepe quas, velit unde esse.
+     </p>
+     <!-- there are also classes, to apply the same effect to an entire class-->
+      <p class="first">
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Iure minus totam qui, sint, eos corrupti deleniti repudiandae cum ab commodi dolore assumenda enim vero impedit vel modi quaerat, nulla quam!
+      </p>
+      <p class="second">
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Esse, corrupti fugit, animi harum alias aliquam enim provident itaque, repudiandae officiis ipsam voluptatibus earum quo cumque totam. Eligendi impedit voluptate tempore.
+      </p>
+      <p class="first">
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Iure minus totam qui, sint, eos corrupti deleniti repudiandae cum ab commodi dolore assumenda enim vero impedit vel modi quaerat, nulla quam!
+      </p>
+      <p class="second">
+        Lorem, ipsum dolor sit amet consectetur adipisicing elit. Esse, corrupti fugit, animi harum alias aliquam enim provident itaque, repudiandae officiis ipsam voluptatibus earum quo cumque totam. Eligendi impedit voluptate tempore.
+      </p>
+
+
+<!-- °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° -->
+        <br>
+        <hr>
+        <h1>--TEXT FONT--</h1>     
+
+        <!-- the text font is an attribute that you can state into the style.css file, you need to write "font-family:" and then the font you want, it's always best to have a backup font in case the browser does not support the font we want -->
+        
+        <!-- 
+            there are also other types of font attributes: 
+            - font-size: 20px that states the size in pixels or in % using 1.1em for example;
+            - font-weight: bold; that states the normality or boldness of the font;
+            - font-style: italic; that states if the font is normal or italic;
+            - font-variant: small-caps; that states if the font is normal or small-caps;
+        -->
+
+        <!-- there are also google fonts, go to the site fonts.google.com, you can select the font you like and link the style.css file by coping the link given by google fonts into the "HTML" part of the document as a <link href="link" rel="stylesheet">. then you can simply call the name of the fonts into the css file-->
+        
+        <!-- finally if it's easyer you can download the fonts from google (.ttf files) and then load them locally from a folder: you need to write into the css file:
+             @font-face{
+            src: url(/fonts/fakefontname.ttf);            the file path of the font
+            font family: fakefontname;                    the name given to the font
+        }-->
+        <h1>
+            this is a test for a font type
+        </h1>
+        <p class="fontina">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat ipsum laudantium aliquam aut error accusantium ullam, recusandae doloremque enim corrupti consequuntur eveniet blanditiis, explicabo, alias harum perferendis veritatis placeat quod.
+        </p>
+
+
+<!-- °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° -->
+        <br>
+        <hr>
+        <h1 class="title">--BORDERS--</h1>  
+
+        <p id="borader1">
+        Lorem ipsum dolor, sit amet consectetur adipisicing elit. Iure minus totam qui, sint, eos corrupti deleniti repudiandae cum ab commodi dolore assumenda enim vero impedit vel modi quaerat, nulla quam!
+        </p>
+        
+
+<!-- °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° -->
+        <br>
+        <hr>
+        <h1>--SHADOWS--</h1>  
+
+        <h1 id="shadowy"> Now we wanna go shadow-y</h1>
+        <div id="box1"></div>
+
+
+<!-- °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° -->
+        <br>
+        <hr>
+        <h1>--MARGINS, the area outside of every element--</h1>  
+
+        <h1 id="marge">let's test the natural margin dimensions (1px)</h1>
+
+
+        <div class="box" id="box2"> i'm a box</div>
+        <div class="box" id="box3"> i'm the better box</div>
+
+
+<!-- °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° -->
+        <br>
+        <hr>
+        <h1>--FLOAT PROPERTY--</h1> 
+
+        <img src="images/IMG_E6726.JPG" height="150px">
+
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat deserunt, ipsum tempora neque quia voluptatem excepturi accusantium nesciunt exercitationem officiis magnam magni asperiores voluptatum itaque consequatur soluta hic est non.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat deserunt, ipsum tempora neque quia voluptatem excepturi accusantium nesciunt exercitationem officiis magnam magni asperiores voluptatum itaque consequatur soluta hic est non.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat deserunt, ipsum tempora neque quia voluptatem excepturi accusantium nesciunt exercitationem officiis magnam magni asperiores voluptatum itaque consequatur soluta hic est non.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat deserunt, ipsum tempora neque quia voluptatem excepturi accusantium nesciunt exercitationem officiis magnam magni asperiores voluptatum itaque consequatur soluta hic est non.</p>
+
+        <br>
+        <!-- the image is occuping the entire width of the document, in the next segment with the help of the float property we will solve this-->
+         <img src="images/IMG_E6726.JPG" height="150px" id="img1">
+
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat deserunt, ipsum tempora neque quia voluptatem excepturi accusantium nesciunt exercitationem officiis magnam magni asperiores voluptatum itaque consequatur soluta hic est non.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat deserunt, ipsum tempora neque quia voluptatem excepturi accusantium nesciunt exercitationem officiis magnam magni asperiores voluptatum itaque consequatur soluta hic est non.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat deserunt, ipsum tempora neque quia voluptatem excepturi accusantium nesciunt exercitationem officiis magnam magni asperiores voluptatum itaque consequatur soluta hic est non.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat deserunt, ipsum tempora neque quia voluptatem excepturi accusantium nesciunt exercitationem officiis magnam magni asperiores voluptatum itaque consequatur soluta hic est non.</p>
+
+        <!-- and also the picture can be set to be always on the right, not only to the left. then we will add another picture into the text opposite-->
+        
+        <!-- when setting a border to the container in wich we have theese pictures, maybe they will exit it when the page is mooving, we have to correct this with the command "display: flow-root;" in css-->
+        
+        <div id="boximgB">
+        <img src="images/IMG_E6726.JPG" height="150px" id="img2">
+
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat deserunt, ipsum tempora neque quia voluptatem excepturi accusantium nesciunt exercitationem officiis magnam magni asperiores voluptatum itaque consequatur soluta hic est non.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat deserunt, ipsum tempora neque quia voluptatem excepturi accusantium nesciunt exercitationem officiis magnam magni asperiores voluptatum itaque consequatur soluta hic est non.</p>
+        
+        <img src="images/witch head nebula.jpg" height="150px" id="img1">
+
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat deserunt, ipsum tempora neque quia voluptatem excepturi accusantium nesciunt exercitationem officiis magnam magni asperiores voluptatum itaque consequatur soluta hic est non.</p>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat deserunt, ipsum tempora neque quia voluptatem excepturi accusantium nesciunt exercitationem officiis magnam magni asperiores voluptatum itaque consequatur soluta hic est non.</p>
+        </div>
+
+
+<!-- °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° -->
+        <br>
+        <hr>
+        <h1>--OVERFLOW PROPERTY--</h1> 
+
+        <!-- the overflow property sets the behavior when content does not fit in the parent element box-->
+
+        <div id="overtherainbow">
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Commodi non totam, enim voluptatibus aut tenetur dolorum odio, aperiam et doloribus repudiandae molestiae reprehenderit cum deleniti? Reiciendis quam dicta magnam reprehenderit.
+            </p>
+        </div>
+
+
+<!-- °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° -->
+        <br>
+        <hr>
+        <h1>--DISPLAY PROPERTY--</h1> 
+
+        <!-- the display property specifies if and how an element is displayed: block-level (h1, div, p, ...) and inline (span, a, img, ...). the inline will start where it begins and only occupy what is needed-->
+
+        <div id="block1">div</div>
+
+        <span id="line1">span</span>
+
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae exercitationem animi velit perspiciatis iste ab earum esse optio hic, in laborum temporibus facilis, ex doloremque neque maxime ad, minima eaque!
+<br><br>
+        <div id="block2">div2</div>
+
+        <span id="line2">span2</span>
+
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni dolorum dignissimos tenetur fuga officia exercitationem consectetur esse, porro totam adipisci culpa laboriosam aut tempora? Tenetur ducimus neque porro. Nam, doloribus.
+<br><br>
+        <div id="block3">div2</div>
+
+        <span id="line3">span2</span>
+
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni dolorum dignissimos tenetur fuga officia exercitationem consectetur esse, porro totam adipisci culpa laboriosam aut tempora? Tenetur ducimus neque porro. Nam, doloribus.
+<br><br>
+        <div id="block4">div2</div>
+
+        <span id="line4">span2</span>
+
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni dolorum dignissimos tenetur fuga officia exercitationem consectetur esse, porro totam adipisci culpa laboriosam aut tempora? Tenetur ducimus neque porro. Nam, doloribus.
+
+
+<!-- °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° -->
+        <br>
+        <hr>
+        <h1>--WIDTH and HEIGHT--</h1> 
+
+        <div class="boxy">
+            <h2>
+                This is number #1
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto distinctio temporibus totam repellat. Velit doloremque eaque natus modi assumenda numquam veniam iste sequi ad veritatis voluptates quaerat, beatae incidunt nisi?</p>
+            </h2>
+        </div>
+        <div class="boxy">
+            <h2>
+                This is number #2
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto distinctio temporibus totam repellat. Velit doloremque eaque natus modi assumenda numquam veniam iste sequi ad veritatis voluptates quaerat, beatae incidunt nisi?</p>
+            </h2>
+        </div>
+
+    <br>
+        <div class="boxylimited">
+            <h2>
+                This is number #3, it's limited
+            </h2>
+        </div>
+
+
+<!-- °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° -->
+        <br>
+        <hr>
+        <h1>--POSITION--</h1> 
+
+        <div id="boxpos1"></div>
+<br><br><br>
+
+        <div id="boxpos2"></div>
+<br><br><br>
+
+        <div id="boxpos3">
+            <div id="boxpos31"></div>
+        </div>
+
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Beatae atque sunt minima consequuntur! Non, quisquam. Tempora vero earum voluptas veritatis, hic ea similique consequatur optio dolorem ab, laudantium in soluta!</p>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Beatae atque sunt minima consequuntur! Non, quisquam. Tempora vero earum voluptas veritatis, hic ea similique consequatur optio dolorem ab, laudantium in soluta!</p>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Beatae atque sunt minima consequuntur! Non, quisquam. Tempora vero earum voluptas veritatis, hic ea similique consequatur optio dolorem ab, laudantium in soluta!</p>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Beatae atque sunt minima consequuntur! Non, quisquam. Tempora vero earum voluptas veritatis, hic ea similique consequatur optio dolorem ab, laudantium in soluta!</p>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Beatae atque sunt minima consequuntur! Non, quisquam. Tempora vero earum voluptas veritatis, hic ea similique consequatur optio dolorem ab, laudantium in soluta!</p>
+        
+        <div id="boxpos4"></div>
+        
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Beatae atque sunt minima consequuntur! Non, quisquam. Tempora vero earum voluptas veritatis, hic ea similique consequatur optio dolorem ab, laudantium in soluta!</p>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Beatae atque sunt minima consequuntur! Non, quisquam. Tempora vero earum voluptas veritatis, hic ea similique consequatur optio dolorem ab, laudantium in soluta!</p>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Beatae atque sunt minima consequuntur! Non, quisquam. Tempora vero earum voluptas veritatis, hic ea similique consequatur optio dolorem ab, laudantium in soluta!</p>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Beatae atque sunt minima consequuntur! Non, quisquam. Tempora vero earum voluptas veritatis, hic ea similique consequatur optio dolorem ab, laudantium in soluta!</p>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Beatae atque sunt minima consequuntur! Non, quisquam. Tempora vero earum voluptas veritatis, hic ea similique consequatur optio dolorem ab, laudantium in soluta!</p>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Beatae atque sunt minima consequuntur! Non, quisquam. Tempora vero earum voluptas veritatis, hic ea similique consequatur optio dolorem ab, laudantium in soluta!</p>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Beatae atque sunt minima consequuntur! Non, quisquam. Tempora vero earum voluptas veritatis, hic ea similique consequatur optio dolorem ab, laudantium in soluta!</p>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Beatae atque sunt minima consequuntur! Non, quisquam. Tempora vero earum voluptas veritatis, hic ea similique consequatur optio dolorem ab, laudantium in soluta!</p>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Beatae atque sunt minima consequuntur! Non, quisquam. Tempora vero earum voluptas veritatis, hic ea similique consequatur optio dolorem ab, laudantium in soluta!</p>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Beatae atque sunt minima consequuntur! Non, quisquam. Tempora vero earum voluptas veritatis, hic ea similique consequatur optio dolorem ab, laudantium in soluta!</p>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Beatae atque sunt minima consequuntur! Non, quisquam. Tempora vero earum voluptas veritatis, hic ea similique consequatur optio dolorem ab, laudantium in soluta!</p>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Beatae atque sunt minima consequuntur! Non, quisquam. Tempora vero earum voluptas veritatis, hic ea similique consequatur optio dolorem ab, laudantium in soluta!</p>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Beatae atque sunt minima consequuntur! Non, quisquam. Tempora vero earum voluptas veritatis, hic ea similique consequatur optio dolorem ab, laudantium in soluta!</p>
+
+
+<!-- °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° °#§[_]@#° -->
+        <br>
+        <hr>
+        <h1>--BACKGROUND IMAGE--</h1> 
+
+        <!-- the higher the resolution of the picture, the better it is: if it's too small, it will repeat itself many times as default -->
+        <div id="backimage">
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Culpa error amet fuga saepe id magni iste sunt! Eos doloribus ad rem vero omnis. Dolores voluptates atque officiis incidunt quaerat odit!</p>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Culpa error amet fuga saepe id magni iste sunt! Eos doloribus ad rem vero omnis. Dolores voluptates atque officiis incidunt quaerat odit!</p>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Culpa error amet fuga saepe id magni iste sunt! Eos doloribus ad rem vero omnis. Dolores voluptates atque officiis incidunt quaerat odit!</p>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Culpa error amet fuga saepe id magni iste sunt! Eos doloribus ad rem vero omnis. Dolores voluptates atque officiis incidunt quaerat odit!</p>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Culpa error amet fuga saepe id magni iste sunt! Eos doloribus ad rem vero omnis. Dolores voluptates atque officiis incidunt quaerat odit!</p>
+        </div>
+
+</body>
